@@ -11,7 +11,7 @@ x-logging: &logging
 
 services:
   postgres:
-    image: postgres:17.11-alpine
+    image: postgres:17.12-alpine
     restart: unless-stopped
     networks: [db]
     logging: *logging
